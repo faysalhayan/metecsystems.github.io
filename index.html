@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MetecSystems — Robotics & Systems Engineering in Jigjiga, Ethiopia</title>
+  <meta name="description" content="MetecSystems — Engineering, defence systems, and robotics solutions tailored for Jigjiga, Ethiopia and the Horn of Africa." />
+  <style>
+    :root{--accent:#0b63ff;--dark:#0f1724;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial,sans-serif;margin:0;background:#f6f8fb;color:var(--dark);line-height:1.55}
+    header{background:linear-gradient(90deg,#071033 0%,#0b2747 100%);color:white;padding:28px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#6dd3ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:white}
+    .nav-links{display:flex;gap:18px;align-items:center}
+    .nav-links a{color:rgba(255,255,255,0.9);text-decoration:none;font-weight:600}
+    .hero{display:flex;gap:30px;align-items:center;padding:48px 0}
+    .hero-left{flex:1}
+    .hero h1{font-size:34px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta{display:inline-block;background:white;color:var(--dark);padding:12px 18px;border-radius:10px;font-weight:700;text-decoration:none}
+    .hero-right{flex:1}
+    .card{background:var(--card);padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(14,20,30,0.06)}
+    .grid{display:grid;gap:18px}
+    .three{grid-template-columns:repeat(3,1fr)}
+    .two{grid-template-columns:repeat(2,1fr)}
+    section{padding:30px 0}
+    h2{margin:0 0 8px}
+    .muted{color:var(--muted)}
+    .service{padding:18px;border-radius:10px;background:linear-gradient(180deg,#fff,#fbfdff);min-height:200px}
+    footer{background:#0b1220;color:#cbd5e1;padding:30px}
+    .projects img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    .badge{display:inline-block;background:rgba(11,99,255,0.1);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:700}
+    @media (max-width:900px){.hero{flex-direction:column}.three{grid-template-columns:1fr}.nav-links{display:none}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="brand">
+          <div class="logo">M</div>
+          <div>
+            <div style="font-weight:800">MetecSystems</div>
+            <div style="font-size:12px;color:rgba(255,255,255,0.75)">Engineering • Defence • Robotics — Jigjiga, Ethiopia</div>
+          </div>
+        </div>
+        <div class="nav-links">
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero">
+        <div class="hero-left">
+          <span class="badge">Based in Jigjiga</span>
+          <h1>Robotics, Defence Systems & Systems Engineering for the Horn of Africa</h1>
+          <p class="muted">MetecSystems designs resilient robotics platforms, integrated defence systems, and systems engineering services adapted to the operational and environmental realities of Jigjiga and eastern Ethiopia.</p>
+          <a class="cta" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-right card">
+          <h3 style="margin-top:0">Quick capabilities</h3>
+          <ul style="margin:12px 0 0;padding-left:18px;color:var(--muted)">
+            <li>Autonomous ground vehicles for logistics and surveillance</li>
+            <li>Embedded systems & real-time controllers</li>
+            <li>Electronic warfare awareness & secure comms</li>
+            <li>Systems engineering, modelling & safety case development</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="services">
+      <div class="card">
+        <h2>Our Services</h2>
+        <p class="muted">Interdisciplinary engineering services focused on robotics, defence, and systems integration — tailored for local partners, NGOs, universities, and defense stakeholders in Jigjiga and the wider Somali region.</p>
+
+        <div class="grid three" style="margin-top:18px">
+          <div class="service">
+            <h3>Robotics & Autonomous Systems</h3>
+            <p class="muted">Design and build autonomous ground and aerial platforms for inspection, logistics and environmental monitoring. Emphasis on low-cost, rugged hardware and energy-efficient autonomy suitable for semi-arid conditions.</p>
+          </div>
+
+          <div class="service">
+            <h3>Defence Systems & Integration</h3>
+            <p class="muted">Systems integration, secure communications, situational awareness and platform hardening. We work with local security forces and regional partners to deliver solutions that respect international law and local community needs.</p>
+          </div>
+
+          <div class="service">
+            <h3>Systems Engineering & Reliability</h3>
+            <p class="muted">Requirements analysis, model-based systems engineering (MBSE), safety cases, and lifecycle planning to ensure systems perform predictably in harsh environments.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected Projects</h2>
+      <p class="muted">Field-tested deployments and engineering initiatives in Jigjiga and the Horn of Africa.</p>
+
+      <div class="grid two projects" style="margin-top:16px">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=60" alt="Autonomous ground vehicle"/>
+          <h3 style="margin-top:12px">Desert Logistics Rover — Pilot</h3>
+          <p class="muted">A rugged UGV prototype designed for last-mile supply runs between remote villages and medical posts, capable of carrying 50+ kg and operating for 18+ hours with solar-augmented charging.</p>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1508873535684-277a3cbcc939?auto=format&fit=crop&w=1200&q=60" alt="Control dashboard"/>
+          <h3 style="margin-top:12px">Integrated ISR Dashboard</h3>
+          <p class="muted">A lightweight dashboard combining live video feeds, ADS-B, and sensor fusion for regional security partners. Designed for low-bandwidth links and intermittent connectivity.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="card">
+        <h2>About MetecSystems — Jigjiga Centre</h2>
+        <p class="muted">MetecSystems was founded to close the technology gap in the Horn of Africa by providing accessible engineering expertise, training, and field-ready systems. Our regional office in Jigjiga focuses on collaboration with local universities, vocational centres, and public-sector partners to grow domestic capacity.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card">
+        <h2>Contact & Partnerships</h2>
+        <p class="muted">Interested in partnerships, field trials, or training? Contact our Jigjiga technical team.</p>
+
+        <form onsubmit="event.preventDefault();alert('This is a static demo. Replace with your backend endpoint.')" style="display:grid;gap:10px;max-width:700px;margin-top:12px">
+          <input type="text" name="name" placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid #e5e7eb" required />
+          <input type="email" name="email" placeholder="Email" style="padding:10px;border-radius:8px;border:1px solid #e5e7eb" required />
+          <textarea name="message" placeholder="Your message" style="padding:10px;border-radius:8px;border:1px solid #e5e7eb" rows="4"></textarea>
+          <button type="submit" style="padding:12px;border-radius:10px;border:0;background:var(--accent);color:white;font-weight:700">Send message</button>
+        </form>
+
+        <div style="margin-top:16px;color:var(--muted)">
+          <strong>Office (Jigjiga):</strong> Industrial Zone, Jigjiga • <br />Phone: +251 9XX XXX XXX • Email: info@metecsystems.et
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+      <div>
+        <div style="font-weight:800">MetecSystems — Jigjiga</div>
+        <div style="font-size:13px;color:#9aa4b2">© 2025 MetecSystems. All rights reserved. Registered in Ethiopia.</div>
+      </div>
+      <div style="color:#9aa4b2">Engineering the future — resilient robotics and systems for the Horn of Africa</div>
+    </div>
+  </footer>
+</body>
+</html>
